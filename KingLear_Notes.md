@@ -1,9 +1,9 @@
 # King Lear 笔记（手写稿转录）
 
-> - 按幕/场顺序排列：Act 1 Scene 1 → Act 4 Scene 2。
+> - 按幕/场顺序排列：Act 1 Scene 1 → Act 4 Scene 6。
 > - 保留原来的用词和语句顺序；划掉的内容已删除；拼写、三单、复数等小错误已改正。
 > - `[?]` = 字迹无法辨认。
-> - 第一批（KingLear.zip）：Act 2 Scene 2 – Act 4 Scene 2；第二批（KL2.zip）：Act 1 Scene 1 – Act 2 Scene 1。
+> - 第一批（KingLear.zip）：Act 2 Scene 2 – Act 4 Scene 2；第二批（KL2.zip）：Act 1 Scene 1 – Act 2 Scene 1；第三批（聊天里发的 5 张）：Act 4 Scene 3 – Act 4 Scene 6。
 
 ---
 
@@ -840,3 +840,92 @@ However, her cruelty prevents a simply sympathetic reading, she is both a produc
 ③ "Yours in the ranks of death."
 → Characterisation of Edmund. This is his only reply to Goneril, which is short and open to interpretation.
 → May suggest that he treats Goneril's desire as another tool for his ambition, like what he used to earn his father's trust.
+
+---
+
+## Act 4 Scene 3
+
+① → Characterisation of Cordelia.
+Her tears are "holy water from her heavenly eyes"
+→ where the religious imagery presents her as nearly saint-like without a single flaw to report
+→ By presenting Cordelia as almost perfect, Shakespeare seems to make her a symbol of goodness and hope, the opposite of her sisters, which could also intensify the tragic effect of her final death.
+
+② "A sovereign shame so elbows him"
+→ Characterisation of Lear
+Lear refused to see Cordelia because he is ashamed of "his own unkindness"
+Lear's recognition seems to move from blaming others to accepting his own guilt
+
+---
+
+## Act 4 Scene 4
+
+① Symbolism of crown
+→ Lear now wears a crown of weeds instead of a golden one, worthless plants replace symbol of royal power
+→ This may mark the collapse of kingship and loss of power
+
+② "No blown ambition doth our arms incite, / But love"
+→ Characterisation of Cordelia,
+She insists the war is for her father not for power, contrast with G, R, E
+→ Contextually, a Jacobean audience may be uneasy about a French army landing in Britain,
+So Cordelia's words may reframe the action as an act of love rather than invasion,
+which may ensure that when her army loses, the audience is more likely to feel a sense of loss rather than patriotic victory.
+
+---
+
+## Act 4 Scene 5
+
+"More convenient is he for my hand / Than for your lady's"
+→ Characterisation of Regan + the sisters' rivalry points toward the tragic outcome
+→ "Convenient" turns marriage into transaction, echoing the love test in 1.1 where Lear exchanged land for declarations of love
+the daughters seemed to have learned that love is a currency for power.
+Therefore, the final destruction for G and R may grow from the same confusion of love with property
+
+"It was great ignorance ... To let him live"
+→ Characterisation → pity as political threat.
+— Regan fears Gloucester because his suffering "moves / All hearts against us"
+She understands pity, but only as a danger to calculate.
+Link to the theme of moral blindness →
+the villain can measure the effect of suffering but can't empathise with it
+— Shakespeare seems to make suffering a form of power held by the powerless,
+the pity that Regan fears is exactly the pity generated in the audience,
+reflecting how tragedy works with pity
+
+---
+
+## Act 4 Scene 6
+
+"How fearful / And dizzy 'tis to cast one's eyes so low"
+→ Setting created through language
+The cliff does not exist, it's only Edgar's invention
+→ Edgar deceives his father to save him and bring him back from despair
+while Edmund deceives his father to destroy him,
+Illusion in the play may perform a double function
+Shakespeare may suggest that illusion is morally neutral,
+its value depends on whether it serves love or self-interest
+
+"Ay, every inch a king"
+→ Irony, he claims full kingship while he keeps no power
+Contextually, in Jacobean legal thought, the king has two bodies,
+the royal office and the mortal man, which can't be separated while he lives
+but in 1.1 Lear tries to separate them, so his peripeteia could be read as a result of separating them:
+a title without power is empty, ... body with king's [?]
+
+"Robes and furred gowns hide all"
+→ Symbol of clothing
+Attack of corrupted justice, the poor are punished for small crimes while the rich hide theirs beneath fine clothes
+Lear was the head of this system, so the speech can be considered as self-indictment and realisation of his own injustice
+→ Anagnorisis [Social, but not personal]
+— Also, he rather turns the grief at his daughters into disgust with all women ["Centaurs"], still placing the blame outside himself.
+→ His situation allows Lear to recognise the injustice of the system he ruled
+yet he still misjudges the people around him → Incomplete
+
+· "When we are born, we cry that we are come / To this great stage of fools"
+→ Theatre metaphor, Shakespeare draws on the idea of the world as a stage
+In As You Like It, "All the world's a stage" uses the image with a wry detachment.
+Lear turns the players into "fools" who enter crying
+making the imagery even bleaker, closer to Macbeth's "poor player"
+→ Lear, who repeatedly failed to keep his patience,
+now tells Gloucester "Thou must be patient"
+Because he now sees suffering as a shared human condition and patience is the only possible response
+The play extends tragedy from one king's error to the suffering shared by all humans,
+and endurance is the only response.
