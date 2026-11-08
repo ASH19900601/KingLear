@@ -1,6 +1,6 @@
 # King Lear 笔记（手写稿转录）
 
-> - 按幕/场顺序排列：Act 1 Scene 1 → Act 4 Scene 6。
+> - 按幕/场顺序排列：Act 1 Scene 1 → Act 4 Scene 7。
 > - 保留原来的用词和语句顺序；划掉的内容已删除；拼写、三单、复数等小错误已改正。
 > - `[?]` = 字迹无法辨认。
 > - 第一批（KingLear.zip）：Act 2 Scene 2 – Act 4 Scene 2；第二批（KL2.zip）：Act 1 Scene 1 – Act 2 Scene 1；第三批（聊天里发的 5 张）：Act 4 Scene 3 – Act 4 Scene 6。
@@ -929,3 +929,56 @@ now tells Gloucester "Thou must be patient"
 Because he now sees suffering as a shared human condition and patience is the only possible response
 The play extends tragedy from one king's error to the suffering shared by all humans,
 and endurance is the only response.
+
+---
+
+## Act 4 Scene 7
+
+> 这一场不是手写笔记，是根据课堂 PPT（King Lear Act 4 Scene 7 analysis）按笔记格式整理的。
+
+**① Staging: "Enter Lear in a chair carried by servants" + soft music (4.7)**
+→ Lear is carried in like a king again, foreshadowing the restoration of hierarchical order and a temporary improvement of fortune
+→ The music replaces the sounds of the storm and the disharmony between Lear and his older daughters, signals a return to harmony
+Contextually, the Jacobean idea of the music of the spheres when the world was in harmony
+→ However, the restoration is only temporary — the play raises hope and then destroys it in 5.3
+
+**② "Restoration hang / Thy medicine on my lips, and let this kiss / Repair those violent harms that my two sisters / Have in thy reverence made!" (4.7)**
+→ Curative / medicinal imagery, contrasts with the disease imagery in previous scenes ("Our court, infected with their manners" 1.4)
+→ Implicit staging (kiss) evokes the love of Cordelia, contrast to the cruelty of Goneril and Regan
+→ The extent of Lear's error of judgement is emphasised: his most loyal daughter has been the most wronged
+
+备选 quote：
+- "O you kind gods, / Cure this great breach in his abused nature!" (4.7)
+
+**③ "Mine enemy's dog, / Though he had bit me, should have stood that night / Against my fire" (4.7)**
+→ Canine imagery + series of rhetorical questions
+→ Goneril and Regan treated their father worse than Cordelia would treat an enemy's dog, evoking their ingratitude
+→ Cordelia retells the storm (3.2), emphasising the frailty and age of Lear and creating pathos
+
+**④ "Thou art a soul in bliss; but I am bound / Upon a wheel of fire, that mine own tears / Do scald like molten lead" (4.7)**
+→ Heavenly imagery: Lear thinks Cordelia is in heaven, contributing to the idealised, saint-like presentation of her (link to "holy water" 4.3)
+→ Wheel of Fortune symbol + metallic imagery: Lear sees himself in hell / purgatory, emphasises the extent of his suffering
+→ Shows his disorientation as he wakes from madness
+
+**⑤ "O, look upon me, sir, / And hold your hands in benediction o'er me: / No, sir, you must not kneel." (4.7)**
+→ Implicit staging: Lear tries to kneel to his daughter
+→ Reversal of 1.1, where Lear demanded public declarations of love from his daughters; now the king humbles himself before the child he banished
+→ Contrast with 2.4, where Lear kneels to Regan mockingly; here the kneeling is sincere → humility and anagnorisis
+→ Cordelia asks for his blessing instead of an apology, showing her unconditional love
+
+**⑥ "I am a very foolish fond old man, / Fourscore and upward" (4.7)**
+→ List of adjectives, Lear's anagnorisis is made explicit as he recognises his own folly
+→ First person "I" replaces the hubristic royal plural "We" "Our" of 1.1
+→ Short, simple, hesitant statements ("I fear I am not in my perfect mind") contrast with his commanding blank verse in 1.1
+Vs. "A poor, infirm, weak, and despised old man" (3.2) — there he lists what he suffers, here he admits what he did
+→ However, "Fourscore and upward" may make the audience question whether his error comes from a tragic flaw or simply the folly of age
+
+**⑦ "I know you do not love me ... You have some cause, they have not." / "No cause, no cause." (4.7)**
+→ Antithesis: Lear accepts that Cordelia has reason to hate him, but still underestimates her love
+→ Cordelia's repetition, "No cause, no cause", shows her lack of resentment and unconditional forgiveness
+→ Echoes her "Nothing" in 1.1: again a short, simple reply, but now it expresses love instead of refusing to perform it
+
+**⑧ "the great rage, / You see, is kill'd in him" (4.7)**
+→ Personification of Lear's temper, suggests his hubris has been cured through suffering
+→ However, the curt imperative "Do not abuse me" (4.7) could be disorientation or the remnants of hubris → recognition may still be incomplete
+
