@@ -1,7 +1,7 @@
 # King Lear 复习笔记（去重背诵版）
 
 > - 完整原稿在 `KingLear_Notes.md`，这份是背诵用的去重版。
-> - **结构：** 先放「通用主题」（跨场次都能用的论点），再按场次 1.1 → 4.7 排。场次里被移到主题或被合并的条目，会留一行「→ 见 …」，方便拿到 extract 时反查。
+> - **结构：** 先放「通用主题」（跨场次都能用的论点），再按场次 1.1 → 4.6 排。场次里被移到主题或被合并的条目，会留一行「→ 见 …」，方便拿到 extract 时反查。
 > - **去重规则：** 用途重复的笔记只留分析更完整的那条作为主 quote，另一条的 quote 降为「备选 quote」；它独有的论点接在主条目分析的后面。
 > - **原句：** 用词和顺序尽量保持原样；合并进来的内容放在原有分析之后。
 > - **标记：** 每个 quote 后面都标了场次，如 (1.2)。标 **(＋)** 的 quote 是原笔记只写了手法、没写台词，妹妹按剧本补上的，背之前请核对一下。
@@ -124,7 +124,7 @@ Serve Lear through action / Serve Lear through revealing truths.
 | 只控诉女儿 | "the poor king her father" (3.6) | 3.6 ② |
 | 开始接受自己的罪 | "A sovereign shame so elbows him" (4.3) | 4.3 ② |
 | 社会层面而非个人层面 | "Robes and furred gowns hide all" (4.6) | 4.6 |
-| 最终接受 | "I am a very foolish fond old man" (4.7) | 4.7 ⑥ |
+| 最终接受 | "I am a very foolish fond old man" (4.7) | 3.2 ③ |
 
 ## 主题六　Gloucester 副线 & sight / moral blindness（索引，分析见各场）
 
@@ -903,56 +903,6 @@ now tells Gloucester "Thou must be patient" (4.6)
 Because he now sees suffering as a shared human condition and patience is the only possible response
 The play extends tragedy from one king's error to the suffering shared by all humans,
 and endurance is the only response.
-
----
-
-## Act 4 Scene 7
-
-**① Staging: "Enter Lear in a chair carried by servants" + soft music (4.7)**
-→ Lear is carried in like a king again, foreshadowing the restoration of hierarchical order and a temporary improvement of fortune
-→ The music replaces the sounds of the storm and the disharmony between Lear and his older daughters, signals a return to harmony
-Contextually, the Jacobean idea of the music of the spheres when the world was in harmony
-→ However, the restoration is only temporary — the play raises hope and then destroys it in 5.3
-
-**② "Restoration hang / Thy medicine on my lips, and let this kiss / Repair those violent harms that my two sisters / Have in thy reverence made!" (4.7)**
-→ Curative / medicinal imagery, contrasts with the disease imagery in previous scenes ("Our court, infected with their manners" 1.4)
-→ Implicit staging (kiss) evokes the love of Cordelia, contrast to the cruelty of Goneril and Regan
-→ The extent of Lear's error of judgement is emphasised: his most loyal daughter has been the most wronged
-
-备选 quote：
-- "O you kind gods, / Cure this great breach in his abused nature!" (4.7)
-
-**③ "Mine enemy's dog, / Though he had bit me, should have stood that night / Against my fire" (4.7)**
-→ Canine imagery + series of rhetorical questions
-→ Goneril and Regan treated their father worse than Cordelia would treat an enemy's dog, evoking their ingratitude
-→ Cordelia retells the storm (3.2), emphasising the frailty and age of Lear and creating pathos
-
-**④ "Thou art a soul in bliss; but I am bound / Upon a wheel of fire, that mine own tears / Do scald like molten lead" (4.7)**
-→ Heavenly imagery: Lear thinks Cordelia is in heaven, contributing to the idealised, saint-like presentation of her (link to "holy water" 4.3)
-→ Wheel of Fortune symbol + metallic imagery: Lear sees himself in hell / purgatory, emphasises the extent of his suffering
-→ Shows his disorientation as he wakes from madness
-
-**⑤ "O, look upon me, sir, / And hold your hands in benediction o'er me: / No, sir, you must not kneel." (4.7)**
-→ Implicit staging: Lear tries to kneel to his daughter
-→ Reversal of 1.1, where Lear demanded public declarations of love from his daughters; now the king humbles himself before the child he banished
-→ Contrast with 2.4, where Lear kneels to Regan mockingly; here the kneeling is sincere → humility and anagnorisis
-→ Cordelia asks for his blessing instead of an apology, showing her unconditional love
-
-**⑥ "I am a very foolish fond old man, / Fourscore and upward" (4.7)**
-→ List of adjectives, Lear's anagnorisis is made explicit as he recognises his own folly
-→ First person "I" replaces the hubristic royal plural "We" "Our" of 1.1
-→ Short, simple, hesitant statements ("I fear I am not in my perfect mind") contrast with his commanding blank verse in 1.1
-Vs. "A poor, infirm, weak, and despised old man" (3.2) — there he lists what he suffers, here he admits what he did
-→ However, "Fourscore and upward" may make the audience question whether his error comes from a tragic flaw or simply the folly of age
-
-**⑦ "I know you do not love me ... You have some cause, they have not." / "No cause, no cause." (4.7)**
-→ Antithesis: Lear accepts that Cordelia has reason to hate him, but still underestimates her love
-→ Cordelia's repetition, "No cause, no cause", shows her lack of resentment and unconditional forgiveness
-→ Echoes her "Nothing" in 1.1: again a short, simple reply, but now it expresses love instead of refusing to perform it
-
-**⑧ "the great rage, / You see, is kill'd in him" (4.7)**
-→ Personification of Lear's temper, suggests his hubris has been cured through suffering
-→ However, the curt imperative "Do not abuse me" (4.7) could be disorientation or the remnants of hubris → recognition may still be incomplete
 
 ---
 
